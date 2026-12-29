@@ -9,7 +9,5 @@
  *   postcss/bootstrap/postcss.config.js      → hugolify-theme-bootstrap
  */
 module.exports = {
-  plugins: [
-    require('autoprefixer')
-  ]
+  plugins: [require('autoprefixer')]
 };

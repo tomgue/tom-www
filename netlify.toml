@@ -3,9 +3,9 @@ command = "yarn build:search"
 publish = "public"
 
 [build.environment]
-HUGO_VERSION = "0.169.0"
-GO_VERSION = "1.27.3"
-NODE_VERSION = "24.22.1"
+HUGO_VERSION = "0.172.4"
+GO_VERSION = "1.27.5"
+NODE_VERSION = "24.24"
 TZ = "Europe/Paris"
 
 [context.production.environment]

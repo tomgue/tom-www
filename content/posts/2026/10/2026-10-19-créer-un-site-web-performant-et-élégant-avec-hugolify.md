@@ -18,7 +18,7 @@ tags:
 
 Depuis quelque temps, je cherchais une solution simple et rapide pour publier sur des sujets qui me passionnent. J'ai exploré et testé de nombreux outils — WordPress, Ghost, Dotclear, voire des systèmes de wiki — avant de découvrir Hugo. Chacun avait ses qualités, mais aucun ne m'offrait la simplicité et la légèreté que je recherchais. Ce qui m'a séduit chez Hugo ? Sa rapidité et son efficacité impressionnantes.
 
-Hugo est un SSG (Static Site Generator, ou générateur de sites statiques) : il compile vos contenus en simples fichiers HTML, servis sans code exécuté côté serveur. Pas de base de données, pas de plugins exposés : la surface d'attaque est réduite au minimum. C'est une solution Jamstack, sobre en carbone — les pages générées sont légères et se chargent à la vitesse de l'éclair.
+Hugo est un générateur de sites statiques, autrement dit un {{< abbr text="SSG" lang="en" >}} : il compile vos contenus en simples fichiers HTML, servis sans code exécuté côté serveur. Pas de base de données, pas de plugins exposés : la surface d'attaque est réduite au minimum. C'est une solution Jamstack, sobre en carbone — les pages générées sont légères et se chargent à la vitesse de l'éclair.
 
 Le principe est simple : une fois votre instance paramétrée, vous pouvez vous consacrer exclusivement à la rédaction. Hugo automatise la quasi-totalité du processus de génération, vous libère des contraintes techniques et vous laisse faire ce que vous préférez : créer. Et pour accompagner cette puissance, j'ai choisi de coupler Hugo avec le thème Hugolify.
 Voyons pourquoi ce duo est, selon moi, gagnant.
@@ -27,8 +27,8 @@ Voyons pourquoi ce duo est, selon moi, gagnant.
 
 Avant de publier, il faut voir Hugo comme une usine bien huilée. Il prend des ingrédients bruts pour en faire un produit fini ultra-rapide :
 
-- **L'ossature (les gabarits HTML / CSS) :** ce sont les plans de construction de votre site, fournis par les thèmes.
-- **Le cerveau (la configuration YAML) :** un ou plusieurs fichiers pour piloter tout votre site (titre, menus, réseaux sociaux).
+- **L'ossature (les gabarits {{< abbr text="HTML" lang="en" >}} / {{< abbr text="CSS" lang="en" >}}) :** ce sont les plans de construction de votre site, fournis par les thèmes.
+- **Le cerveau (la configuration {{< abbr text="YAML" lang="en" >}}) :** un ou plusieurs fichiers pour piloter tout votre site (titre, menus, réseaux sociaux).
 
 {{< alert text="Hugo accepte aussi le TOML et le JSON pour la configuration." state="info" >}}
 
@@ -40,7 +40,7 @@ Avant de publier, il faut voir Hugo comme une usine bien huilée. Il prend des i
 Si Hugo est le moteur, Hugolify est la carrosserie et le tableau de bord intelligent. Pourquoi ce choix ?
 
 - **Un design « clean » :** basé sur un système maison de design tokens ou sur Bootstrap 5, il offre un rendu professionnel et moderne immédiat.
-- **Accessibilité et SEO :** Hugolify est conçu pour être rapide et bien référencé nativement.
+- **Accessibilité et {{< abbr text="SEO" lang="en" >}} :** Hugolify est conçu pour être rapide et bien référencé nativement.
 - **Flexibilité :** il apporte des fonctionnalités qu'Hugo n'a pas par défaut — un large choix de CMS headless pour l'édition, des sections de contenu prêtes à l'emploi, une fonction de recherche ou encore les modes sombre/clair.
 - **Le petit plus :** Hugolify permet de personnaliser l'apparence sans avoir à plonger dans des centaines de lignes de code.
 

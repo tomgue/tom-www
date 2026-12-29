@@ -1,0 +1,25 @@
+abbreviations:
+  - abbr: CSS
+    title: Feuilles de style en cascade
+  - abbr: HTML
+    title: Langage de balisage hypertexte
+  - abbr: SEO
+    title: Optimisation pour les moteurs de recherche
+  - abbr: SSG
+    title: Système de génération de site statique
+  - abbr: DIY
+    title: Faites-le vous-même
+  - abbr: CMS
+    title: Système de gestion de contenu
+  - abbr: NAS
+    title: Serveur de stockage en réseau
+  - abbr: RGPD
+    title: Règlement général sur la protection des données
+  - abbr: VOSTFR
+    title: Version originale sous-titrée en français
+  - abbr: YAML
+    title: Yet Another Markup Language
+  - abbr: TOML
+    title: Tom's Obvious, Minimal Language
+  - abbr: JSON
+    title: JavaScript Object Notation

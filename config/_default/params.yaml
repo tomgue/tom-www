@@ -17,6 +17,10 @@ icons:
 #   header: '/assets/images/logo.svg'
 #   footer: '/assets/images/logo-footer.svg' # default: /assets/images/logo.svg
 
+# Render-hook
+headings:
+  anchor: true
+
 css:
   darkmode: true
   preload: true
@@ -145,7 +149,7 @@ admin:
       summary: "**{{title}}** - {{draft | ternary('⛔️ Brouillon', '✅ _Publié_')}}"
     docs:
       reorder: true
-      
+
       media_folder: /assets/images/uploads/docs
       public_folder: /images/uploads/docs
       summary_fields:

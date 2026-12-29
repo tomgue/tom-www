@@ -1,6 +1,6 @@
 imports:
- 
   # Modules
+  - path: github.com/hugolify/hugolify-theme-render-hook
   - path: github.com/hugolify/hugolify-theme-docs/v2
   - path: github.com/hugolify/hugolify-theme-posts-authors/v2
   - path: github.com/hugolify/hugolify-theme-posts-categories/v2

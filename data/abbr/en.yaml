@@ -1,0 +1,21 @@
+abbreviations:
+  - abbr: CSS
+    title: Cascading Style Sheets
+  - abbr: HTML
+    title: HyperText Markup Language
+  - abbr: SEO
+    title: Search Engine Optimization
+  - abbr: SSG
+    title: Static Site Generator
+  - abbr: DIY
+    title: Do It Yourself
+  - abbr: CMS
+    title: Content Management System
+  - abbr: NAS
+    title: Network Attached Storage
+  - abbr: YAML
+    title: Yet Another Markup Language
+  - abbr: TOML
+    title: Tom's Obvious, Minimal Language
+  - abbr: JSON
+    title: JavaScript Object Notation
