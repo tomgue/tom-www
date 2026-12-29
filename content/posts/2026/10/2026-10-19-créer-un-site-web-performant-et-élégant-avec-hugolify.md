@@ -30,7 +30,7 @@ Avant de publier, il faut voir Hugo comme une usine bien huilée. Il prend des i
 - **L'ossature (les gabarits {{< abbr text="HTML" lang="en" >}} / {{< abbr text="CSS" lang="en" >}}) :** ce sont les plans de construction de votre site, fournis par les thèmes.
 - **Le cerveau (la configuration {{< abbr text="YAML" lang="en" >}}) :** un ou plusieurs fichiers pour piloter tout votre site (titre, menus, réseaux sociaux).
 
-{{< alert text="Hugo accepte aussi le {{< abbr text="TOML" lang="en" >}} et le {{< abbr text="JSON" lang="en" >}} pour la configuration." state="info" >}}
+{{< alert text="Hugo accepte aussi le TOML et le JSON pour la configuration." state="info" >}}
 
 - **Le carburant (le Markdown) :** c'est ici que vous écrivez. Pas de code complexe, juste du texte pur et simple.
 - **Le produit fini :** Hugo compile le tout en un site statique. Pas de lenteur, uniquement de la performance pure.
@@ -40,7 +40,7 @@ Avant de publier, il faut voir Hugo comme une usine bien huilée. Il prend des i
 Si Hugo est le moteur, Hugolify est la carrosserie et le tableau de bord intelligent. Pourquoi ce choix ?
 
 - **Un design « clean » :** basé sur un système maison de design tokens ou sur Bootstrap 5, il offre un rendu professionnel et moderne immédiat.
-- **Accessibilité et {{< abbr text="SOE" lang="en" >}} :** Hugolify est conçu pour être rapide et bien référencé nativement.
+- **Accessibilité et {{< abbr text="SEO" lang="en" >}} :** Hugolify est conçu pour être rapide et bien référencé nativement.
 - **Flexibilité :** il apporte des fonctionnalités qu'Hugo n'a pas par défaut — un large choix de CMS headless pour l'édition, des sections de contenu prêtes à l'emploi, une fonction de recherche ou encore les modes sombre/clair.
 - **Le petit plus :** Hugolify permet de personnaliser l'apparence sans avoir à plonger dans des centaines de lignes de code.
 
