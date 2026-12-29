@@ -2,6 +2,7 @@
   "htmlElements": {
     "tags": [
       "a",
+      "abbr",
       "address",
       "article",
       "aside",
@@ -24,6 +25,7 @@
       "h3",
       "head",
       "header",
+      "hr",
       "html",
       "i",
       "iframe",
@@ -60,6 +62,11 @@
       "alert-heading",
       "alert-info",
       "alert-warning",
+      "anchor-heading",
+      "anchor-heading-1",
+      "anchor-heading-2",
+      "anchor-heading-3",
+      "anchor-heading-link",
       "author",
       "authors",
       "avatar",
